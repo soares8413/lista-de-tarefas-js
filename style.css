@@ -1,0 +1,135 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #331F19; 
+}
+
+.container {
+    text-align: center;
+    background-color: #CBBBA7;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 600px;
+    border: 2px solid #8B7D70;
+}
+
+h1 {
+    color: #331F19;
+}
+
+p {
+    color: #331F19;
+    font-size: 1.1em;
+}
+
+button {
+    background-color: #60041A;
+    color: #F4F0EA;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #A34743;
+}
+
+input[type="text"] {
+    padding: 10px;
+    width: 80%;
+    max-width: 500px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 2px solid #8B7D70;
+    border-radius: 5px;
+    font-size: 1em;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus {
+    border-color: #60041A;
+    box-shadow: inset 0 2px 4px rgba(96, 4, 26, 0.3);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+ul li {
+    background-color: #F4F0EA;
+    color: #331F19;
+    padding: 10px 15px;
+    margin: 8px 0;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+/* Faz o texto ocupar o espaço disponível para facilitar o clique */
+ul li span {
+    flex: 1;
+    text-align: left;
+}
+
+/* Risca o texto quando a tarefa recebe a classe concluida */
+ul li.concluida span {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.btn-excluir {
+    background-color: #A34743;
+    color: #F4F0EA;
+    padding: 6px 12px;
+    margin: 0 0 0 10px;
+    font-size: 0.85em;
+    border-radius: 4px;
+}
+
+.btn-excluir:hover {
+    background-color: #60041A;
+/* Estilo dos botões de filtro */
+.filtros {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.btn-filtro {
+    background-color: #8B7D70;
+    color: #F4F0EA;
+    padding: 6px 14px;
+    font-size: 0.85em;
+    margin-top: 0;
+}
+
+.btn-filtro:hover {
+    background-color: #60041A;
+}
+
+/* Destaca o botão de filtro ativo */
+.btn-filtro.ativo {
+    background-color: #60041A;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+}
